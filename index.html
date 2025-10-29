@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | ProKodeHub</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="contact-card">
+      <h1>Get in Touch ✉️</h1>
+      <p>We’d love to hear from you! Fill out the form below and we’ll get back to you soon.</p>
+
+      <form id="contactForm">
+        <div class="input-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required />
+          <small class="error" id="nameError"></small>
+        </div>
+
+        <div class="input-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="you@example.com" required />
+          <small class="error" id="emailError"></small>
+        </div>
+
+        <div class="input-group">
+          <label for="message">Your Message</label>
+          <textarea id="message" placeholder="Type your message..." rows="5" required></textarea>
+          <small class="error" id="messageError"></small>
+        </div>
+
+        <button type="submit" id="submitBtn">Send Message</button>
+      </form>
+
+      <div id="responseMessage"></div>
+    </div>
+  </div>
+</body>
+</html>
